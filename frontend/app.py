@@ -6,4 +6,4 @@ if st.button("Analyze"):
     res = requests.post("http://localhost:8000/analyze/", data={"text": text_input}) 
     sentiment = res.json().get("sentiment", "Error") 
     st.subheader("Predicted Sentiment:") 
-    st.write(sentiment)   
+    st.write(sentiment)    

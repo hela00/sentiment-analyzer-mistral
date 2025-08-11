@@ -9,4 +9,4 @@ def analyze_sentiment(text: str = Form(...)):
     json={"model": "mistral", "prompt": prompt, "stream": False} 
     ) 
     result = response.json() 
-    return {"sentiment": result["response"].strip()}  
+    return {"sentiment": result["response"].strip()}   
